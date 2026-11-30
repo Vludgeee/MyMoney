@@ -1,2 +1,2 @@
 rootProject.name = "mymoney"
-include(":domain", ":data")
+include(":domain", ":data", ":application")
